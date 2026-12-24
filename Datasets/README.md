@@ -3,7 +3,7 @@
 This folder contains datasets containing data from the project.
 
 ### 1. A collection of named entities from sources on Yugoslav nonalignment
-These are pilot datasets created from a small corpus of Yugoslav archival and print sources concerning the activities of the Socialist Alliance of the Working People of Yugoslavia in the 1950s. They serve as partial basis for our inquiry on the life of [Veljko Vlahović](https://fr.wikipedia.org/wiki/Veljko_Vlahovi%C4%87) and his contribution to nonalignment.
+Pilot datasets created from a small corpus of Yugoslav archival and print sources concerning the activities of the Socialist Alliance of the Working People of Yugoslavia in the 1950s. They serve as partial basis for our inquiry on the life of [Veljko Vlahović](https://fr.wikipedia.org/wiki/Veljko_Vlahovi%C4%87) and his contribution to nonalignment.
 
 The workflow was composed of the following steps:
 
@@ -18,3 +18,8 @@ The workflow was composed of the following steps:
 This dataset contains data about more than 50 non-communist political organizations with which socialist Yugoslavia had contacts and cooperation throughout the 1950s. The data comes from the archives of the Commission for Internatinal Relations of the Socialist Alliance of the Working People of Yugoslavia, and more specifically from its annual reports and summaries of political cooperation abroad.
 
 The data can be also visualized on an interactive map (vibe-coded on Python using Plotly) [here](https://digitalkosovski.github.io/yugoslav_international_contacts/).
+
+### 3. Datasets for the Development of our Data Model
+
+Preliminary datasets from some of our first experiments with Yugoslav and Chilean archival and press sources. These were gathered for illustrative purposes for an article about how to develop an adequate data model for our relational database.
+
