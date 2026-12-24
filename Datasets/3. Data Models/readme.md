@@ -13,7 +13,7 @@ In this approach, a node file includes all the organizations and shows their par
 ### 2. Folder DM2:
 
 - A visual representation of the conceptual schema of DM2.
--
+
 - Preliminary data on contacts between the League of Communists of Yugoslavia and the Progressive Socialist Party of Lebanon from 1952 to 1974. These datasets are based on archival research in the Archives of Yugoslavia (Fond 507, League of Communists of Yugoslavia), complemented by information from the Yugoslav newspaper *Borba*. The data is currently in the process of being contrasted and enriched with data coming from the Lebanese political press.
 
 This approach follows a logic more similar to the one of a relational database, first connecting different types of entities through the use of foreign keys, and only later curating files for nodes and edges.
